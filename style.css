@@ -1,0 +1,19 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Estilo general de Página Principal*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+}
+.header {
+    background-color: aquamarine;
+
+}
+.banner {
+    background-image: url("images/excited-shocked-sale-woman-sitting-with-paper-shopping-bags.jpg");
+}

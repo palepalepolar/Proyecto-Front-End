@@ -1,0 +1,1 @@
+Este proyecto es de una pagina web que simula ser el sitio de un emprendimiento. Anuncia descuentos y permite iniciar sesión para poder almacenar el carrito de compras
